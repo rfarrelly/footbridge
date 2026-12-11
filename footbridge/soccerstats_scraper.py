@@ -298,8 +298,8 @@ def get_fixtures(league):
         return empty_df
 
     url = (
-        f"https://www.soccerstats.com/nodeweb/en-gb/leagues/"
-        f"{country_slug}/{league_slug}/{league}/matchlist/bymonth"
+        f"https://www.soccerstats.com/en-gb/leagues/"
+        f"{country_slug}/{league_slug}/{league}/matchlist"
     )
 
     try:
